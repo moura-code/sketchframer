@@ -12,4 +12,4 @@ SketchUp extension distributed as a `.rbz` package.
 
 ## Latest version
 
-**v1.7.0** — `2026_08_27.Sketchframer.v1.7.0.rbz`
+**v1.8.0** — `2026_11_25.Sketchframer.v1.8.0.rbz`
